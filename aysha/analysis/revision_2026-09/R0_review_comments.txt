@@ -1,3 +1,14 @@
+Editor's comments:
+
+1. Please ensure that the title is concise, preferably within 15 words to effectively convey the import of the study. As a recommendation, colons and em-dashes are to be avoided, and abbreviations are to be used only sparingly if necessary. Avoid fancy/cutesy titles and question marks.
+2. Please review carefully the publications on this subject in Solar Energy and other sources to clearly distinguish the novel contributions of the presented work. A convincing discussion of the significant new contributions of the study relative to the prior literature needs to be included in the Introduction section.
+3. Use of AI or generative text is NOT ALLOWED as it is not original work and amounts to plagiarism. If used, please provide a justification and identify the portions fully for editorial evaluation and to avoid any post publication retractions.
+4. Please proofread your manuscript carefully for grammar, structure, and typographical errors to adhere to standard usage of English in scientific publications.
+5. Please ensure that all figures, graphs and illustrations are clear with readable font colors and sizes when reduced in size during production. Along the same lines, use appropriate marker sizes and line styles in graphs for clarity. Do not use boxes surrounding graphs and legends. Figures should not have figure titles; instead, the figures must be described in the figure captions.
+6. Author changes are NOT PERMITTED at this stage. For manuscripts with more than three authors, and/ or authors across multiple institutional affiliations, provide justification for the significant contribution of each author to the work presented.
+7. Please ensure that the author information in the manuscript matches exactly that in the Editorial Manager system. Preferably, verifiable institutional email addresses must be used for all authors.
+
+
 REVIEWER_1
 
 The manuscript is scientifically promising and reasonably well structured. It presents an interesting experimental investigation of the limitations of conventional validation approaches for volumetric solar receiver models. Moreover, it addresses a relevant problem in concentrating solar thermal research. Additionally, it is impressive that authors declare the usage of AI clearly in detail.
