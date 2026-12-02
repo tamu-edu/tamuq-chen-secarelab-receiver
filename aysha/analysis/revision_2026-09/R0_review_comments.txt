@@ -1,0 +1,31 @@
+REVIEWER_1
+
+The manuscript is scientifically promising and reasonably well structured. It presents an interesting experimental investigation of the limitations of conventional validation approaches for volumetric solar receiver models. Moreover, it addresses a relevant problem in concentrating solar thermal research. Additionally, it is impressive that authors declare the usage of AI clearly in detail.
+Please just clarify and consider the following comments to have a solid quality of the manuscript.
+(1) In Section 5.2, the authors identify nonuniform channel-flow distribution and peripheral bypass as possible explanations for the observed increase in the number of transfer units with Reynolds number. However, neither mechanism is directly measured. The available pressure measurements are also insufficient to distinguish them.
+I recommended the authors to clearly separate experimentally established findings from hypothesized physical mechanisms. A quantitative sensitivity analysis or simplified flow-distribution model would strengthen the proposed explanation.
+(2) The comparison between the experimentally determined exponent (+0.341 ± 0.040) and the theoretical value of −1 is an important contribution (Sections 4.2 and 5.2). However, the −1 scaling applies specifically to single-stream models with flow-independent conductance. It does not necessarily characterize models employing Reynolds-dependent heat-transfer coefficients or more general coupled transport formulations.
+Please clarify the precise class of models excluded by their analysis and avoid extending the conclusion beyond those assumptions.
+(3) Section 4.6 reports substantial discrepancies between radiometric irradiance estimates and energy-balance-derived values. In addition, Table 2 includes a nominal efficiency greater than unity for one operating condition. I think that these discrepancies suggest important limitations in the thermal energy accounting, including possible non-stationarity, measurement bias, or uncertainty in delivered irradiance.
+It would be nice to clarify the physical interpretation of these results and evaluate whether the same uncertainties could affect the inferred heat-transfer trends.
+(4) The authors are encouraged to strengthen the discussion of physics-based solar-energy modelling and model validation by considering relevant recent literature. For example, the study “Optimizing monthly solar PV tilt angles and energy yield across global climate zones: A hybrid machine learning and PVLib approach” (Renewable Energy, 260, 125163, https://doi.org/10.1016/j.renene.2025.125163) provides a complementary perspective on physics-based modelling and performance evaluation. Although the application differs from volumetric solar receivers, this reference may help contextualize the broader importance of evaluating model reliability under different operating conditions.
+(5) Please check , clarify and provide a clearer justification for interpreting thermocouple tolerance specifications as 95% coverage bounds in the Monte Carlo uncertainty analysis in section 3.4.
+
+REVIEWER_2
+
+This is an interesting and methodologically original contribution to the Solar Energy readership. However, the manuscript has several issues that must be addressed before it can be evaluated fully.
+1. The author should improve the structure and organization of the manuscript to meet the publication quality standard.
+2. The principal conclusion that flow maldistribution is responsible for the observed Reynolds-number dependence remains an interpretation rather than a directly demonstrated physical mechanism.
+3. The limited number of cooling experiments raises concerns about thermal capacitance identification, which the author might clarify.
+4. The proposed flow-mal-distribution mechanism requires a more quantitative analysis.
+5. The assumption of uniform flow distribution requires further examination. Please elaborate on it for more consistency.
+6. The authors report significant differences between the radiometric measurements and the apparent energy-balance estimates of aperture irradiance. There is still confusion. The author should further clarify thermal energy balance and solar irradiance uncertainty.
+7. The manuscript uses different thermocouple configurations to characterize the receiver's side-wall, internal, and outlet temperatures, which may introduce significant systematic errors. A more comprehensive uncertainty assessment would improve confidence in the reported thermal gradients and the derived heat-transfer parameters.
+8. It is suggested the author further justify the applicability of the proposed NTU methodology.
+9. The manuscript should better connect the experimental findings with numerical model development. The current form is looking decoupled.
+10. The author should check consistency in reference formatting, journal abbreviations, and bibliographic information.
+11. Please improve the readability of figure labels, legends, axis units, and uncertainty bars.
+12. It would be nice if the author could clarify the limitations of the installed differential-pressure measurement and its implications for the proposed flow-mal-distribution mechanism.
+13. Please improve and strengthen the discussion throughout the results section.
+14. The title is somewhat categorical. Please refine the title of the manuscript.
+15. Substantial revisions are necessary to strengthen the theoretical interpretation, improve the uncertainty assessment, clarify the limitations of the experimental methodology, and distinguish demonstrated findings from proposed mechanisms.
