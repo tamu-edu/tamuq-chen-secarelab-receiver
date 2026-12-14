@@ -1,0 +1,3 @@
+Zero-bias grouped exponent: 0.35584964545145487
+Critical endpoint-amplitude (if found): 37.67975492888098 K
+Bias is a hypothetical flow-correlated observed-T3 offset; endpoint values are +/- amplitude, with independent flux intercepts in grouped regression.

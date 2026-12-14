@@ -1,0 +1,3 @@
+check,max_abs_N_difference,max_abs_beta_difference
+nominal 15-run set,4.198177799175085e-6,1.2217021175819909e-6
+20 randomized 15-run draws,4.818503579251399e-6,1.3221119322115449e-6

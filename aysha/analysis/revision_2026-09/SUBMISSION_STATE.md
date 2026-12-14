@@ -27,12 +27,12 @@ Highlights prepared for the submission form (Elsevier caps each at 85 characters
 
 ## 2. Which files are current
 
-| File | Status |
-|---|---|
-| `manuscript_revised_v3_endnote.md` | **Canonical.** EndNote `{Surname, Year #RecNum}` citations, submitted title and keywords |
+| File                                   | Status                                                                                                                                      |
+| -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| `manuscript_revised_v3_endnote.md`     | **Canonical.** EndNote `{Surname, Year #RecNum}` citations, submitted title and keywords                                                    |
 | `manuscript_revised_v3_withfigures.md` | Same body text, numeric `[n]` citations and figure embeds, but **one edit behind**: it still carries the old title and the old keyword line |
-| `supplementary_material_endnote.md` | Canonical supplementary, EndNote citations |
-| `supplementary_material.md` | Numeric-citation counterpart |
+| `supplementary_material_endnote.md`    | Canonical supplementary, EndNote citations                                                                                                  |
+| `supplementary_material.md`            | Numeric-citation counterpart                                                                                                                |
 
 A normalized diff of the two manuscript masters shows they differ in exactly two lines, the title
 and the keywords; everything else is identical once citation format and figure embeds are set
@@ -160,3 +160,9 @@ In the development tree the scripts live in `revision_2026-09/` with the raw fil
 `../RAW/`, which is what their built-in defaults assume, so the flags can be omitted there.
 Julia is not installed in the analysis sandbox, so any change to either script has to be run once
 on the author's machine before its output can be trusted.
+
+
+
+# 8. final submission
+
+eventually the manuscript v10 (with supplementary v3) have been submitted to SEJ. we have just received the reviewers' and editor's comments. currently preparing the required information to proceed with a revised submission.
