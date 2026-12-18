@@ -1,22 +1,35 @@
-# R1 draft for differential pressure limitations
+# R1-4.7: installed differential pressure (R2-12; supporting R1-1)
 
-Addresses R2-12 and supports R1-1. Revised on 2 December 2026.
-The submitted Word documents have not been edited.
+**Baselines:** `R0 manuscript_v10.docx`, sections 2.2, 4.7, 5.2 and 5.3; `R0 SupplementaryMaterial_v3.docx`, S8. Keep the measured/predicted values, model decomposition and Figure S1. These edits clarify what the installed pressure signal can establish. R1-1 also requires the separate mechanism and sensitivity qualifications mapped in `R1_draft_5_2.md`; pressure data alone do not satisfy its request for a quantitative mechanism test.
 
-## Replacement qualification in section 4.7
+1. **Section 2.2, paragraph beginning “Differential pressure across the monolith”.** Replace “so the readings cannot resolve it” with “which limits the accuracy of the smallest inferred drops; the accuracy specification does not state the instrument's resolution”. Replace the final clause “the pressure drop can discriminate between the two mechanisms” with “a face-to-face pressure series with a sealed-clearance control could help constrain the candidate mechanisms discussed in section 5.2”. This is the same change mapped in `R1_draft_3_1_renom.md`; apply it only once.
 
-> The installed differential-pressure measurement has two distinct limitations. Its specified accuracy of +/-0.2 mbar is approximately 83% of the smallest predicted monolith drop, 0.24 mbar, and 15% of the largest, 1.29 mbar. It is consequently poorly suited to the lowest-flow conditions, although the accuracy specification does not imply zero resolution throughout the campaign. The slightly negative lowest-flow reading is inconsistent with a passive pressure loss under steady forward flow and indicates an offset or other installation-related error; it does not by itself identify a unique cause.
->
-> In addition, the pressure taps span the monolith and surrounding flow passages. Their signal cannot be assigned to the monolith alone without accounting for those additional contributions. The composite monolith calculation attributes 95-99% of its predicted drop to core friction; this does not establish the losses of the surrounding plumbing. The present pressure records therefore neither establish nor exclude channel redistribution or peripheral bypass, and they cannot determine the absorber's intrinsic linear or quadratic pressure-flow characteristic.
->
-> A lower-range, zero-checked transducer connected immediately across the monolith faces would provide a more discriminating pressure-flow series. Repeating that series with the peripheral clearance sealed would further constrain bypass. Pressure data would then test candidate resistance models, but a unique flow-distribution mechanism should not be claimed from pressure alone without the accompanying controls.
+2. **Section 4.7, paragraph beginning “The installed differential-pressure measurement is assessed”.** Replace the final sentence beginning “A negative drop across a resistance” with:
 
-## Cross-reference in section 5.2
+   > The slightly negative lowest-flow signal is inconsistent with a passive pressure loss under steady forward flow and suggests an offset or installation error, without identifying its cause. The specified ±0.2 mbar accuracy is comparable to the smallest predicted monolith drop (0.24 mbar); it is an accuracy specification, not a measured zero offset or a digital resolution.
 
-> The installed pressure records do not distinguish these candidate mechanisms because of their accuracy and measurement-boundary limitations (section 4.7).
+3. **Next paragraph beginning “Pressure drop is the quantity”.** Keep its literature context. Replace the final two sentences, beginning “Our transducer spans”, with:
 
-## Values and terminology
+   > The installed taps include the monolith and surrounding passages, so DP1 cannot isolate the absorber's pressure–flow characteristic or distinguish channel redistribution from peripheral bypass. A lower-range, zero-checked, face-to-face pressure series with a sealed-clearance control would better constrain the candidate mechanisms (SM S8), but pressure alone would not identify a unique flow split.
 
-The prediction and accuracy values are from outputs/results.json, pressure_drop.
-Accuracy is not synonymous with resolution, repeatability or zero offset. No new pressure
-measurement or pressure-derived flow split is reported.
+4. **Section 5.2, paragraph discussing redistribution and peripheral bypass.** Add after the two candidate mechanisms: “The installed differential-pressure records do not distinguish these candidates because the taps include surrounding passages and the accuracy is comparable to the predicted monolith drop at low flow (section 4.7).” This supports R1-1; retain the broader non-identification and outlet-bias qualifications in `R1_draft_5_2.md`.
+
+5. **Section 5.3, first paragraph beginning “Three measurements, ranked by benefit”.** Keep the proposed pressure series and sealed-clearance control. Replace “would resolve the remaining questions” with “would help constrain the remaining questions”, “would discriminate them” with “could help distinguish their predictions when combined with the sealed-clearance control and independent flow or outlet measurements”, and “would place the absorber on one side or the other” with “would help assess the relevant pressure–flow regime”. Replace “expected signal 0.20 to 1.0 mbar” with the model's 0.24–1.29 mbar range if retained. Remove “resolvable to a few percent” unless an installation-specific error budget supports it.
+
+## Supplementary material: S8
+
+6. **Paragraph beginning “The resulting prediction is 0.24 to 1.29 mbar”.** Retain the prediction, measured comparisons and 95–99% model decomposition. Replace the sentence beginning “A negative drop across a resistance” through the end of that paragraph with:
+
+   > The slightly negative DP1 reading at the lowest flow is inconsistent with a passive loss under steady forward flow, but cannot establish a unique zero-offset cause. The specified ±0.2 mbar accuracy is close to the smallest predicted monolith drop; it is not the instrument's digital resolution. The taps include passages outside the monolith, and the nearly constant DP2 reading of −0.26 to −0.30 mbar provides no independent monolith characteristic. Figure S1 shows these comparisons.
+
+7. **Next paragraph beginning “This matters because pressure drop”.** Retain the literature context and the calculated Darcy/Forchheimer reference. Replace “Our honeycomb therefore sits by construction on the instability-prone, linear side” through the final claim that the proposed measurement “would discriminate” with:
+
+   > The ideal fully developed laminar core model has a linear pressure–flow characteristic, but the installed measurement cannot determine the heated absorber's characteristic or its stability: it includes the surrounding passages and has an accuracy floor comparable to the smallest predicted monolith drop. A lower-range, face-to-face series with a sealed-clearance control could test resistance predictions and help constrain bypass; independent flow or outlet information would still be needed to identify the actual distribution.
+
+**Response-letter position:** R2-12 is addressed by stating the ±0.2 mbar accuracy (not resolution), the 0.24–1.29 mbar predicted monolith drop and the broader tap boundary, with corrected conclusions in 4.7 and S8. For R1-1 this establishes why pressure cannot identify redistribution or bypass; the broader response must also separate those hypotheses from observations and refer to the independent sensitivity analysis in sections 4.2/5.2. That outlet-bias sensitivity is not a quantitative test of either proposed flow mechanism; the reviewer suggested such a test as a way to strengthen the explanation, so the response must explicitly limit the mechanistic claim rather than imply it has been demonstrated.
+
+## Draft reviewer responses
+
+**R2-12.** Thank you. We have clarified the installed differential-pressure measurement in sections 2.2, 4.7 and 5.3 and SM S8. The specified ±0.2 mbar is an accuracy figure, not the digital resolution, and is comparable to the smallest predicted monolith drop (0.24 mbar). Moreover, the pressure taps include the monolith and surrounding passages. The slightly negative lowest-flow reading cannot uniquely establish its error source. The installed signal therefore cannot determine the absorber's pressure–flow characteristic or distinguish channel redistribution from bypass. We now describe a face-to-face, zero-checked pressure series with a sealed-clearance control as a way to constrain these hypotheses, while noting that pressure alone would not identify a unique flow split.
+
+**R1-1 (pressure contribution to the broader response).** We agree that neither channel redistribution nor peripheral bypass was directly measured. Sections 4.2 and 5.2 now distinguish the observed temperature trends and residuals of the tested closure families from these candidate mechanisms. The installed pressure channel cannot discriminate them for the accuracy and tap-boundary reasons detailed in section 4.7 and SM S8. We therefore removed the causal attribution and added a quantitative sensitivity to a hypothetical flow-correlated outlet-temperature bias; this scenario can change the inferred transfer-unit trend but does not measure a probe error or validate a flow split. We did not fit a flow-distribution model, because channel and bypass flows were not measured and its parameters would be underconstrained. Direct face-to-face pressure with a sealed-clearance control, together with independent outlet-enthalpy and spatial-temperature information, would be needed to test the physical explanations.

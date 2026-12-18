@@ -853,8 +853,6 @@ begin # Monte Carlo uncertainty propagation
                 [h_gas(a, b) for (a, b) in zip(perturbed.Tamb, perturbed.T3_ss)]
 
             groups = dimensionless(perturbed)
-            groups.Re ./= 1 + 0.02 * randn(rng)
-            groups.Nu ./= 1 + 0.01 * randn(rng)
             try
                 fit = power_law_fit(groups.Re, groups.Nu)
                 push!(samples["Nu_a"], fit.prefactor)

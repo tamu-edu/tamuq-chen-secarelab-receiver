@@ -54,12 +54,12 @@ E3 is IGNORE in the current comments file and remains outside this work.
 
 ## Independent analysis products
 
-| Task | Findings | Reproducible calculation | Separate outputs |
-| --- | --- | --- | --- |
-| Scope and wall roots | R1_scope_findings.md | R1_scope_check.jl | R1_scope_outputs/ |
-| Uncertainty formulation | R1_uncertainty_findings.md | R1_uncertainty_check.jl | R1_uncertainty_outputs/ |
-| Energy, windows and outlet bias | R1_thermal_findings.md | R1_thermal_check.jl | R1_thermal_outputs/ |
-| Cooling identification | R1_cooling_findings.md | R1_cooling_check.jl | R1_cooling_outputs/ |
+| Task                              | Findings                         | Reproducible calculation      | Separate outputs              |
+| --------------------------------- | -------------------------------- | ----------------------------- | ----------------------------- |
+| Scope and wall roots              | R1_scope_findings.md             | R1_scope_check.jl             | R1_scope_outputs/             |
+| Uncertainty formulation           | R1_uncertainty_findings.md       | R1_uncertainty_check.jl       | R1_uncertainty_outputs/       |
+| Energy, windows and outlet bias   | R1_thermal_findings.md           | R1_thermal_check.jl           | R1_thermal_outputs/           |
+| Cooling identification            | R1_cooling_findings.md           | R1_cooling_check.jl           | R1_cooling_outputs/           |
 | Regression covariance and figures | R1_figure_statistics_findings.md | R1_figure_statistics_check.jl | R1_figure_statistics_outputs/ |
 
 Each findings file records actual execution and assumptions. Smoke results, if any, are not
@@ -74,64 +74,73 @@ compared with legacy 0.34077 and 0.00309. Its regression SE remains approximatel
 These are conditional sensitivity results under the retained MFC model, not a completed
 replacement of the production uncertainty archive or a bound on installed-probe bias.
 
-## Replacement blocks and status
+## Manuscript edit maps and status
 
-| Draft | Purpose | Incorporation status |
-| --- | --- | --- |
-| R1_draft_3_1_renom.md | Nominal flow, downstream metering and temperature-only NTU identity | Revised for author review |
-| R1_draft_3_4_tolerance.md | Justified rectangular calibration model and separate drift | Revised; use isolated results, not relabelled legacy intervals |
-| R1_table_probe_error_budget.md | Calibration versus installation effects and ambient implementation gap | Revised |
-| R1_draft_4_2_scope.md | NTU applicability, limited closure rejection and multiple roots | Revised with numerical checks |
-| R1_participation_bound.md | Conditional amplification, not measured participation fraction | Revised |
-| R1_draft_4_4_cooling_n.md | Finite-sample, window and estimator limitations | Revised with new refits |
-| R1_draft_4_6.md | Energy boundary, drift and common measurement uncertainty | Revised with new window checks |
-| R1_draft_4_7.md | Pressure accuracy, tap boundary and discrimination limits | Revised |
-| R1_draft_5_2.md | Observations, conditional tests and candidate mechanisms | Rewritten with qualifications |
-| R1_draft_model_implications.md | Connection to numerical-model development and identification | New proposed insertion |
-| R1_figure_changes.md | Existing code status and covariance-band requirement | Revised; code promotion pending |
-| R1_figure_captions.md | Submitted numbering and alternative band descriptions | Revised; match the actual selected shade |
-| R1_v10_corrections.md | Cross-document numerical and interpretation corrections | Revised |
+On 15 December 2026, all nine `R1_draft_*.md` files were recast as local edit maps against
+`R0 manuscript_v10.docx` (and the identified SM S2/S4 passages). Each gives the opening sentence
+of the paragraph to edit and separates retained text from insertions, short replacements and
+response-letter positions. These maps do not indicate that the submitted Word files were edited.
+The longer numerical findings remain in the separate `R1_*_findings.md` files.
+
+| Draft                          | Purpose                                                                | Incorporation status                                                                                                                                                                                          |
+| ------------------------------ | ---------------------------------------------------------------------- |:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| R1_draft_3_1_renom.md          | Nominal flow, downstream metering and temperature-only NTU identity    | Local edits in sections 2.1, 2.2, 3.1<br/> [KK: adopted modified versions of the recommendations and added some responses]                                                                                    |
+| R1_draft_3_4_tolerance.md      | Justified rectangular calibration model and separate drift             | Local edits in 3.4 and SM S2; numerical promotion conditional on MFC reconciliation<br/>[KK: from the suggestions I adopted all but ignored #2]                                                               |
+| R1_table_probe_error_budget.md | Calibration versus installation effects and ambient implementation gap | Revised<br/>[KK: the table is added in SM S2 but not the paragraph since it was too much]                                                                                                                     |
+| R1_draft_4_2_scope.md          | NTU applicability, limited closure rejection and multiple roots        | Local edits in 3.1 [KK: OK], 4.2 [KK: OK but with modified suggestions] and SM S4 [KK: OK] [KK Note: the revisions do not seem to respond directly to R2-8 and R1-2, we will need to work on those responses] |
+| R1_participation_bound.md      | Conditional amplification, not measured participation fraction         | Revised [KK not adopted]                                                                                                                                                                                      |
+| R1_draft_4_4_cooling_n.md      | Finite-sample, window and estimator limitations                        | Sentence changes and one addition in 4.4<br/>[KK Note: I did not follow the suggested modifcations because they appear complex. I used my own version]                                                        |
+| R1_draft_4_6.md                | Energy boundary, drift and common measurement uncertainty              | Local edits and two additions in 4.6; Table 2 note<br/>[KK Note: after a few revisions the changes have adopted]                                                                                              |
+| R1_draft_4_7.md                | Pressure accuracy, tap boundary and discrimination limits              | Local edits in 2.2, 4.7 and 5.3<br/>[KK note: adapted all the suggestions but with my own revisions]                                                                                                          |
+| R1_draft_5_2.md                | Observations, conditional tests and candidate mechanisms               | Paragraph-specific claim edits in 4.3, 5.2–5.4, abstract and conclusions                                                                                                                                      |
+| R1_draft_introduction.md       | Title, novelty and limited literature comparison                       | Sentence-level edits in title, Introduction and abstract pointer<br/>[KK some edits but most based on other mds]                                                                                              |
+| R1_draft_model_implications.md | Connection to numerical-model development and identification           | One proposed paragraph after section 5.1<br/>[adopted]                                                                                                                                                        |
+| R1_figure_changes.md           | Existing code status and covariance-band requirement                   | Revised; code promotion pending                                                                                                                                                                               |
+| R1_figure_captions.md          | Submitted numbering and alternative band descriptions                  | Revised; match the actual selected shade                                                                                                                                                                      |
+| R1_v10_corrections.md          | Cross-document numerical and interpretation corrections                | Revised                                                                                                                                                                                                       |
 
 The legacy R1_participation_bound.csv retains phi column names for provenance. They do not
 represent physically measured fractions; the corresponding markdown defines their assumptions.
 
 ## Point by point coverage
 
-| Comment | Action or source | Remaining requirement |
-| --- | --- | --- |
-| E1 | Less categorical title, preferably <=15 words | Author title selection and SM synchronization |
-| E2 | Distinguish novelty from earlier receiver and monolith measurements | Focused literature verification and introduction paragraph |
-| E3 | IGNORE in source comments | None in this work |
-| E4 | R1_v10_corrections.md and all replacement blocks | Full Word proofreading after incorporation |
-| E5 | R1_figure_changes.md and R1_figure_captions.md | Statistical shade selection/implementation and final-size inspection |
-| E6 | Two authors but multiple affiliations | Confirm actual contributions; retain author list/order |
-| E7 | Compare manuscript author metadata with submission system | Author verification and available institutional emails |
-| R1-1 | Scope, conditional amplification, pressure and mechanism drafts | Incorporate evidence tiers and measurement limits |
-| R1-2 | R1_draft_4_2_scope.md and section 5.2 | Mirror scope in abstract and conclusions |
-| R1-3 | Thermal checks and R1_draft_4_6.md | Incorporate energy balance and bias/window sensitivities |
-| R1-4 | Suggested PV/PVLib study considered previously as broad context | Decide a relevant citation or reasoned response; verify current literature |
-| R1-5 | R1_draft_3_4_tolerance.md and uncertainty checks | Report actual assumed distribution and scenario results |
-| R2-1 | Reordered scientific argument and corrections | Final manuscript organization and proofreading |
-| R2-2 | R1_draft_5_2.md | Keep mechanism attribution conditional everywhere |
-| R2-3 | R1_draft_4_4_cooling_n.md | Distinguish uncertainty types and identification assumptions |
-| R2-4 | R1_participation_bound.md plus T3 sensitivity | State no mechanism model solved; do not claim unique mechanism |
-| R2-5 | R1_draft_3_1_renom.md | Nominal versus local Reynolds numbers and unmeasured split |
-| R2-6 | R1_draft_4_6.md | Consistent system boundary and alternative-input spans |
-| R2-7 | Probe table and uncertainty checks | Unmeasured installation effects remain limitations |
-| R2-8 | Scope draft and multiple-root check | Explicit reduction assumptions and branch choice |
-| R2-9 | R1_draft_model_implications.md | Incorporate model/validation target mapping |
-| R2-10 | R1_v10_corrections.md | Full reference audit in EndNote/Word |
-| R2-11 | Covariance tables, figure plan and captions | Correct or relabel shade; do not infer missing pointwise bars |
-| R2-12 | R1_draft_4_7.md | Accuracy versus resolution and measurement boundary |
-| R2-13 | Revised interpretation blocks | Integrate discussion without repeating claims |
-| R2-14 | Less categorical title | Author selection |
-| R2-15 | Summary of linked scientific revisions | Final response after incorporation |
+| Comment | Action or source                                                    | Remaining requirement                                                      |
+| ------- | ------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| E1      | Less categorical title, preferably <=15 words                       | Author title selection and SM synchronization                              |
+| E2      | Distinguish novelty from earlier receiver and monolith measurements | Focused literature verification and introduction paragraph                 |
+| E3      | IGNORE in source comments                                           | None in this work                                                          |
+| E4      | R1_v10_corrections.md and all replacement blocks                    | Full Word proofreading after incorporation                                 |
+| E5      | R1_figure_changes.md and R1_figure_captions.md                      | Statistical shade selection/implementation and final-size inspection       |
+| E6      | Two authors but multiple affiliations                               | Confirm actual contributions; retain author list/order                     |
+| E7      | Compare manuscript author metadata with submission system           | Author verification and available institutional emails                     |
+| R1-1    | Scope, conditional amplification, pressure and mechanism drafts     | Incorporate evidence tiers and measurement limits                          |
+| R1-2    | R1_draft_4_2_scope.md and section 5.2                               | Mirror scope in abstract and conclusions                                   |
+| R1-3    | Thermal checks and R1_draft_4_6.md                                  | Incorporate energy balance and bias/window sensitivities                   |
+| R1-4    | Suggested PV/PVLib study considered previously as broad context     | Decide a relevant citation or reasoned response; verify current literature |
+| R1-5    | R1_draft_3_4_tolerance.md and uncertainty checks                    | Report actual assumed distribution and scenario results                    |
+| R2-1    | Reordered scientific argument and corrections                       | Final manuscript organization and proofreading                             |
+| R2-2    | R1_draft_5_2.md                                                     | Keep mechanism attribution conditional everywhere                          |
+| R2-3    | R1_draft_4_4_cooling_n.md                                           | Distinguish uncertainty types and identification assumptions               |
+| R2-4    | R1_participation_bound.md plus T3 sensitivity                       | State no mechanism model solved; do not claim unique mechanism             |
+| R2-5    | R1_draft_3_1_renom.md                                               | Nominal versus local Reynolds numbers and unmeasured split                 |
+| R2-6    | R1_draft_4_6.md                                                     | Consistent system boundary and alternative-input spans                     |
+| R2-7    | Probe table and uncertainty checks                                  | Unmeasured installation effects remain limitations                         |
+| R2-8    | Scope draft and multiple-root check                                 | Explicit reduction assumptions and branch choice                           |
+| R2-9    | R1_draft_model_implications.md                                      | Incorporate model/validation target mapping                                |
+| R2-10   | R1_v10_corrections.md                                               | Full reference audit in EndNote/Word                                       |
+| R2-11   | Covariance tables, figure plan and captions                         | Correct or relabel shade; do not infer missing pointwise bars              |
+| R2-12   | R1_draft_4_7.md                                                     | Accuracy versus resolution and measurement boundary                        |
+| R2-13   | Revised interpretation blocks                                       | Integrate discussion without repeating claims                              |
+| R2-14   | Less categorical title                                              | Author selection                                                           |
+| R2-15   | Summary of linked scientific revisions                              | Final response after incorporation                                         |
 
 ## Author side integration order
 
 1. Review the corrected scope and measurement limitations before accepting replacement text.
 2. Reconcile the MFC specification and choose which uncertainty scenario to incorporate.
-3. Insert revised section 3-5 blocks and SM tables; update abstract and conclusions consistently.
+3. Apply the paragraph-specific edits in the nine R1 drafts to the submitted Word manuscript,
+   then make only the mapped SM S2/S4, Table 2, abstract and conclusion changes. Reconcile
+   the MFC documentation before promoting revised uncertainty values.
 4. Correct or explicitly relabel the figure shade, finalize captions and check publication-size layout.
 5. Finalize title, novelty, references, contributions and submission metadata.
 6. Prepare response blocks using the reviewer's exact comment, actual change and final page/line
