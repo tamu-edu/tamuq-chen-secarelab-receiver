@@ -10,6 +10,11 @@
 
    [KK Note: changed it but differently]
 
+3a. **R1-4, paragraph beginning “None of the experimental or computational studies we reviewed”.** After its final Capuano et al. sentence and before “First, this work provides”, add these two sentences to the same paragraph:
+
+   > Lin et al. [new reference] tested PV tilt predictions against PVLib simulations across climate zones, illustrating the broader need to assess model performance under varied conditions.
+
+   This is a brief methodological parallel, not evidence about receiver heat-transfer closures. Add the reference through EndNote and update numbering. **Reviewer note:** R1-4.
 4. **Next paragraph beginning “First, this work provides”.** Keep the dataset, section map, reference-temperature sensitivity and distinction between observation and model. Replace the three-sentence claim beginning “Instead of fitting a coefficient's value” through “independent of the coefficient value” with:
 
    > We compare the flow trend of a profile-inferred transfer-unit index with the inverse-flow reference for a fixed integrated conductance in a single stream, and test finite families of shared conductance profiles directly against the outlet measurements. Both comparisons depend on the stated wall reconstruction and measurement assumptions (sections 4.2 and 5.2).
@@ -26,4 +31,4 @@
 
 6. **Abstract:** use the sentence-level edit map at the end of `R1_draft_5_2.md`. Keep the experimental setup and primary observations.
 
-**Response-letter position:** The Introduction now identifies the combination of spatial and transient sensitivity tests as the contribution relative to the cited steady-design and modelling literature. The title and scope statements have been narrowed. For the suggested PV/PVLib paper (R1-4), respond courteously that its PV orientation problem has a different physical system and validation target; a citation is optional and should be added only if a concrete relevant connection is established. This is a reasoned response, not a new receiver-literature comparison.
+**Response-letter position:** The Introduction now identifies the combination of spatial and transient sensitivity tests as the contribution relative to the cited steady-design and modelling literature. The title and scope statements have been narrowed. For R1-4, cite Lin et al. in the Introduction as a distinct example of evaluating a PVLib-trained model across held-out locations and climate regimes. Explain that its reference target is PVLib-generated optimal tilt, whereas this study evaluates measured receiver temperatures across flows and irradiance levels. Do not present it as validation of a receiver heat-transfer closure.
